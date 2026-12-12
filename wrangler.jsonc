@@ -1,0 +1,13 @@
+{
+  "name": "url-shortener",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-10-24",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api", "/api/*", "/s", "/s/*", "/go", "/go/*", "/preview", "/preview/*", "/health"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "url-shortener" }
+  ]
+}

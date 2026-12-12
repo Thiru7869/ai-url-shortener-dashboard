@@ -1,0 +1,11 @@
+node_modules/
+dist/
+test-results/
+.env*
+!.env.example
+
+.data/
+.wrangler/
+
+.vercel/
+backups/
