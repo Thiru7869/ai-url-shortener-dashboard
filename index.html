@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Create and manage short links with custom aliases, expiry dates and access limits.">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <title>URL Shortener</title>
+    <script>try { var t; try { t = localStorage.getItem("link-desk.theme") } catch (e) {} if (!t && matchMedia("(prefers-color-scheme: dark)").matches) t = "dark"; if (t === "dark") document.documentElement.dataset.theme = "dark" } catch (e) {}</script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <button id="backToTop" type="button" aria-label="Back to top" title="Back to top" hidden>
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="m4 13 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
