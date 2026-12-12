@@ -1,6 +1,6 @@
 # URL Shortener
 
-[![View deployment on Vercel](https://img.shields.io/badge/View%20on-Vercel-black?logo=vercel)](https://vercel.com/reddytn4-7157s-projects/ai-url-shortener-dashboard/6QRRmXp3ZoXhUmKLVj1BmHF1GPrj)
+[![App Live — open URL Shortener](https://img.shields.io/badge/App%20Live-1f4fc4?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-url-shortener-dashboard-32mfcvdym-reddytn4-7157s-projects.vercel.app/)
 
 A no-account short-link service with QR codes. Visitors paste a destination, get a short address (`/s/<alias>`) and a downloadable QR code, and manage the link later with a private edit key.
 
